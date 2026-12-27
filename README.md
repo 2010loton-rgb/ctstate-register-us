@@ -1,6 +1,6 @@
 # CT State registration tool — GitHub Actions (US runner)
 
-Private repo. Runs Playwright/Chromium on `ubuntu-latest` (GitHub-hosted,
+Repo is public ONLY because private Actions is billing-blocked on this account; applicant data lives solely in encrypted Secrets and register artifacts are uploaded AES-256 encrypted. Runs Playwright/Chromium on `ubuntu-latest` (GitHub-hosted,
 usually US) to reach the CT State portal from a US IP.
 
 ## Workflows
@@ -16,7 +16,7 @@ usually US) to reach the CT State portal from a US IP.
 {
   "first_name": "...", "middle_name": "...", "last_name": "...",
   "gender": "Male", "dob": "MM/DD/YYYY",
-  "email": "name@loton.loc.cc", "password": "...",
+  "email": "name@example.com", "password": "...",
   "phone": "000-000-0000",
   "street": "...", "city": "...", "state": "TX", "zip": "00000",
   "hs_grad_date": "06/01/YYYY", "hs_start": "September YYYY"
